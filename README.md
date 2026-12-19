@@ -4,11 +4,12 @@
 
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="32" />, I'm İbrahim</h1>
 
-<h3 align="center">Game Developer & Software Developer 🎮</h3>
+<h3 align="center">Unity Game Developer & Computer Engineer 🎮</h3>
 
-- 🎮 Currently working on **DarkOfSea**
-- 🌱 Learning game mechanics with **Unity** and **C#**
-- 📍 Türkiye
+- 🎮 Currently building a **physics-based online co-op game** with **Unity 6**, **C#**, **Netcode for GameObjects**, and **Steamworks.NET**
+- 🛠️ Previously worked on **Dark of Sea** (Unity, Mirror Networking, Linux Dedicated Server) and **Conquerline** (Hifive Games)
+- 🚀 Focused on **multiplayer systems**, **gameplay & physics programming**, **UI/UX**, and **clean, testable Unity architecture**
+- 📍 Ankara, Türkiye
 - 📫 How to reach me: [ibrahimunal0066@gmail.com](mailto:ibrahimunal0066@gmail.com)
 
 ### Connect with me:
